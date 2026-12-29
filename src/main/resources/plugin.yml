@@ -1,0 +1,5 @@
+name: GunpowderCraft
+version: '1.0'
+main: me.craft.gunpowder.GunpowderPlugin
+api-version: '1.21.11'
+description: Craft gunpowder from redstone and glowstone dust
